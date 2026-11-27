@@ -1,0 +1,1 @@
+update products set price=price + (0.08 * price) where category ='Laptop';

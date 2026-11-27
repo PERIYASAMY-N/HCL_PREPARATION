@@ -1,0 +1,1 @@
+update employee set department='Customer Success' where department = 'Support';
