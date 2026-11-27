@@ -1,0 +1,1 @@
+select product_name,price from products where price>=1000 and price<=5000;
