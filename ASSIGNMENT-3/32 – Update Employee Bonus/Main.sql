@@ -1,0 +1,1 @@
+update employees set bonus=(0.10*salary) where experience_years between 3 and 6;
