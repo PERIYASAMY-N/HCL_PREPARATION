@@ -1,0 +1,1 @@
+select department from departments group by department having count(*)>2;
