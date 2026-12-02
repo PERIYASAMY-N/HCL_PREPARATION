@@ -1,0 +1,32 @@
+
+# Ignore database configuration containing passwords
+config.env
+
+# Ignore compiler build output
+build/
+
+# Ignore log files
+*.log
+
+# Exception: Track audit.log
+!audit.log
+
+
+git status
+*****O/P*********
+Untracked files:
+    .gitignore
+    audit.log
+    main.c
+    utils.c
+
+
+
+
+
+
+
+    git add main.c utils.c audit.log .gitignore
+
+
+    git commit -m "Add source files and gitignore"
