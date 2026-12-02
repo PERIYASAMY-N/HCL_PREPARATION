@@ -1,0 +1,24 @@
+git switch main
+
+
+
+
+
+
+git merge --ff-only feature/search
+
+
+O/P--------
+* C4 Add search functionality
+* C3 Implement search logic
+* C2 Initial application
+* C1 Project setup
+
+
+
+
+
+
+
+
+git log --oneline --graph

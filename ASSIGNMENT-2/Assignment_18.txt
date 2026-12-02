@@ -1,0 +1,7 @@
+# Edit pricing.c and keep DISCOUNT_RATE 15
+
+git add pricing.c
+git rebase --continue
+
+# Alternative: cancel the entire rebase
+git rebase --abort

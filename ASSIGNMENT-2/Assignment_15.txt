@@ -1,0 +1,15 @@
+git merge feature/footer
+
+git status
+
+git diff --name-only --diff-filter=U
+
+# Edit index.html and keep:
+# <title>TechSoft Student Portal</title>
+
+git add index.html
+
+git commit -m "Resolve merge conflict in page title"
+
+git status
+git log --oneline --graph --all

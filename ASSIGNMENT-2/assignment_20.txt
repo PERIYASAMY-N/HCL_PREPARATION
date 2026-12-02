@@ -1,0 +1,38 @@
+
+# 1. Create and switch branch
+git switch -c feature/invoice
+
+# 2. Commit invoice feature
+git add invoice.c
+git commit -m "Add invoice generation"
+
+# 3. Fetch latest changes
+git fetch origin
+
+# 4. Merge latest main into feature branch
+git merge origin/main
+
+# 5. Manually resolve invoice.c conflict
+# Keep both changes and remove conflict markers
+
+# 6. Stage and complete merge
+git add invoice.c
+git commit -m "Resolve invoice merge conflict"
+
+# 7. Push feature branch
+git push -u origin feature/invoice
+
+# 8. Switch to main
+git switch main
+
+# 9. Merge with visible merge commit
+git merge --no-ff feature/invoice -m "Merge invoice feature"
+
+# 10. Push main
+git push origin main
+
+# 11. Delete local branch
+git branch -d feature/invoice
+
+# 12. Delete remote branch
+git push origin --delete feature/invoice
