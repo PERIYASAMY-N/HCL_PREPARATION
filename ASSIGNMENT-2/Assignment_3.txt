@@ -1,0 +1,20 @@
+git add attendance.py  report.py
+
+git commit -m "Add attendance report"
+
+git status 
+
+
+
+
+
+
+**********output**********
+On branch main
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+
+        modified:   notes.txt
+
+no changes added to commit

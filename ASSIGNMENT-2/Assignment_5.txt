@@ -1,0 +1,14 @@
+ git remote add origin git@github.com:karthik/library-app.git
+
+
+ git push -u origin main
+
+ git push
+
+ git pull
+
+ git remote -v
+
+ *****o/p******
+ origin  git@github.com:karthik/library-app.git (fetch)
+origin  git@github.com:karthik/library-app.git (push)
